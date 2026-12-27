@@ -1,0 +1,8 @@
+# Ket qua chay (tu sinh moi lan chay)
+**/ket_qua/
+# Build
+**/build/
+build*/
+*.o
+*.obj
+*.log
